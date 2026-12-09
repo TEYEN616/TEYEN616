@@ -13,7 +13,7 @@
 
 ## Projekte
 
-### 🏷️ TYN Sticker Printing
+### 🏷️ [TYN Sticker Printing](https://github.com/TEYEN616/tyn-sticker-printing)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
@@ -24,7 +24,7 @@ Aus einem alten Mini-PC wurde ein Homeserver, auf dem meine eigene Web-App läuf
 
 | | |
 | :--- | :--- |
-| <img src="assets/editor-mobil.png" width="220" alt="Bild-Editor am Handy"> | **Was ich gebaut habe**<br>• Flask-App mit Einladungen, Wochenkontingent, Freigabe und Bild-Editor<br>• Druck über CUPS auf HERMA-Etikettenbögen, Bogen per Drag & Drop planen<br>• Docker Compose, nginx mit TLS, CSP und Login-Drosselung, Let's Encrypt<br>• Gehärtete Container, automatische Updates, Trivy-Scan, 27 Tests<br><br>**Stack** `Python` `Flask` `SQLite` `Docker Compose` `nginx` `CUPS` `Debian`<br><br><sub>Das Repository ist noch privat und wird gerade für die Veröffentlichung vorbereitet.</sub> |
+| <img src="assets/editor-mobil.png" width="220" alt="Bild-Editor am Handy"> | **Was ich gebaut habe**<br>• Flask-App mit Einladungen, Wochenkontingent, Freigabe und Bild-Editor<br>• Druck über CUPS auf HERMA-Etikettenbögen, Bogen per Drag & Drop planen<br>• Docker Compose, nginx mit TLS, CSP und Login-Drosselung, Let's Encrypt<br>• Gehärtete Container, automatische Updates, Trivy-Scan, 27 Tests<br><br>**Stack** `Python` `Flask` `SQLite` `Docker Compose` `nginx` `CUPS` `Debian`<br><br>👉 **[Zum Repository](https://github.com/TEYEN616/tyn-sticker-printing)** |
 
 ### ☸️ Minikube · Terraform · Argo CD
 
