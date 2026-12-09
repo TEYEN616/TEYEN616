@@ -49,3 +49,7 @@ Infrastructure as Code und GitOps im Kleinen: Terraform setzt einen Kubernetes-C
 </p>
 
 **Gerade im Fokus:** IT-Controlling, Enterprise Architecture Management und Threat Modeling mit STRIDE.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/tim-h%C3%B6tzel-a1b942299/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Tim_Hötzel-0071e3?style=flat-square&logo=linkedin&logoColor=white"></a>
+</p>
