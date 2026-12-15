@@ -24,7 +24,7 @@ Aus einem alten Mini-PC wurde ein Homeserver, auf dem meine eigene Web-App läuf
 
 | | |
 | :--- | :--- |
-| <img src="assets/editor-mobil.png" width="220" alt="Bild-Editor am Handy"> | **Was ich gebaut habe**<br>• Flask-App mit Einladungen, Wochenkontingent, Freigabe und Bild-Editor<br>• Druck über CUPS auf HERMA-Etikettenbögen, Bogen per Drag & Drop planen<br>• Docker Compose, nginx mit TLS, CSP und Login-Drosselung, Let's Encrypt<br>• Gehärtete Container, automatische Updates, Trivy-Scan, 27 Tests<br><br>**Stack** `Python` `Flask` `SQLite` `Docker Compose` `nginx` `CUPS` `Debian`<br><br>👉 **[Zum Repository](https://github.com/TEYEN616/tyn-sticker-printing)** |
+| <img src="assets/editor-mobil.png" width="220" alt="Bild-Editor am Handy"> | **Was ich gebaut habe**<br>• Flask-App mit Einladungen, Wochenkontingent, Freigabe und Bild-Editor<br>• Druck über CUPS auf Avery- oder HERMA-Etikettenbögen, Bogen per Drag & Drop planen<br>• SVG/PDF-Upload (z. B. Unterschrift), scharf gerastert mit PyMuPDF<br>• Docker Compose, nginx mit TLS, CSP und Login-Drosselung, Let's Encrypt<br>• Gehärtete Container, automatische Updates, Trivy-Scan, 33 Tests<br><br>**Stack** `Python` `Flask` `SQLite` `Docker Compose` `nginx` `CUPS` `Debian`<br><br>👉 **[Zum Repository](https://github.com/TEYEN616/tyn-sticker-printing)** |
 
 ### ☸️ Minikube · Terraform · Argo CD
 
