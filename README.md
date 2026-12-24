@@ -14,5 +14,5 @@ Freunde laden Bilder hoch, ich gebe sie frei, mein Laserdrucker druckt sie auf E
 
 ### Weitere Projekte
 
-- **Kubernetes mit GitOps:** Terraform setzt den Cluster auf, Argo CD übernimmt jede Änderung aus dem Git.
+- **Kubernetes mit GitOps:** Terraform installiert Argo CD im Cluster, Argo CD übernimmt jede Änderung aus dem Git.
 - **[Persönliche Webseite](https://github.com/TEYEN616/teyen616.github.io):** Kletterroute, 3D-Bausatz und Stickerbogen mit p5.js, Three.js und GSAP.
