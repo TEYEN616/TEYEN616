@@ -1,27 +1,18 @@
-<p align="center"><a href="https://teyen616.github.io/"><img alt="Meine Webseite: eine Figur klettert eine Wand hoch, an jeder Station steht ein Projekt" src="assets/klettern.gif" width="840"></a></p>
+<a href="https://teyen616.github.io/"><img alt="Tim Hötzel, Master Wirtschaftsinformatik an der HTW Berlin, Werkstudent Applikationsentwicklung bei Mercedes-Benz. Zur Webseite" src="assets/kopf.png" width="100%"></a>
 
-**Tim Hötzel**, Master Wirtschaftsinformatik an der HTW Berlin. Ich baue Systeme, die jeden Tag laufen. [Selbst hochklettern](https://teyen616.github.io/) oder hier weiterlesen:
+Ich entwickle Webanwendungen und betreibe sie selbst, vom Code bis zum eigenen Server. [Webseite](https://teyen616.github.io/) | [LinkedIn](https://www.linkedin.com/in/tim-h%C3%B6tzel-a1b942299/)
 
-<h3><a href="https://github.com/TEYEN616/tyn-sticker-printing"><img alt="Homeserver und Sticker-App" src="assets/station-homeserver.png" width="840"></a></h3>
+### Ausgewähltes Projekt: [Sticker-App](https://github.com/TEYEN616/tyn-sticker-printing)
 
-Aus einem alten Mini-PC wurde ein Server, auf dem meine eigene Web-App läuft. Freunde laden Bilder hoch, ich gebe sie frei, mein Laserdrucker macht Sticker daraus.
+Freunde laden Bilder hoch, ich gebe sie frei, mein Laserdrucker druckt sie auf Etikettenbögen. Die App läuft auf einem alten Mini-PC mit 4 GB RAM.
 
-- **Anwendung:** Python, Flask und SQLite, mit Einladungen, Freigabe und Bild-Editor
-- **Betrieb:** Debian, Docker Compose, nginx mit TLS, Druck über CUPS
-- **Sicherheit:** gehärtete Container, Login-Drosselung, Trivy-Scan, 33 Tests
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/architektur-dark.png"><img alt="Architektur: Browser, nginx, Flask-App mit SQLite, CUPS, Drucker" src="assets/architektur-light.png" width="100%"></picture>
 
-[Code ansehen](https://github.com/TEYEN616/tyn-sticker-printing)
+- **Docker Compose statt Kubernetes:** Für vier Container wäre ein Cluster nur Ballast.
+- **Sicherheit:** Container ohne Sonderrechte, Login-Drosselung, Content-Security-Policy, Trivy-Scan.
+- **Qualität:** 33 automatische Tests, Images werden wöchentlich neu gebaut.
 
-<h3><img alt="Kubernetes mit GitOps" src="assets/station-kubernetes.png" width="840"></h3>
+### Weitere Projekte
 
-Terraform setzt mit Minikube einen Cluster auf und installiert Argo CD. Argo CD bringt eine nginx-App per Helm-Chart hinein, und jede Änderung im Git landet automatisch im Cluster.
-
-<h3><a href="https://github.com/TEYEN616/teyen616.github.io"><img alt="Webseite als Kletterroute" src="assets/station-webseite.png" width="840"></a></h3>
-
-Drei Seiten ohne Build-Schritt: die [Kletterroute](https://teyen616.github.io/) mit p5.js, ein [3D-Bausatz](https://teyen616.github.io/bausatz/) mit Three.js und ein [Stickerbogen](https://teyen616.github.io/sticker/) mit GSAP.
-
-<h3><img alt="Werkzeug und Kontakt" src="assets/station-kontakt.png" width="840"></h3>
-
-Python, Flask, Docker, Kubernetes, Terraform, Argo CD, nginx, Debian, Git. Im Studium gerade: IT-Controlling, Enterprise Architecture Management, Threat Modeling mit STRIDE.
-
-[LinkedIn](https://www.linkedin.com/in/tim-h%C3%B6tzel-a1b942299/)
+- **Kubernetes mit GitOps:** Terraform setzt den Cluster auf, Argo CD übernimmt jede Änderung aus dem Git.
+- **[Persönliche Webseite](https://github.com/TEYEN616/teyen616.github.io):** Kletterroute, 3D-Bausatz und Stickerbogen mit p5.js, Three.js und GSAP.
