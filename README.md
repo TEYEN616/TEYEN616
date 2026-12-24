@@ -1,3 +1,13 @@
+<p align="center">
+  <a href="https://teyen616.github.io/"><img alt="Meine Webseite: eine Figur klettert eine Wand hoch, an jeder Station steht ein Projekt" src="assets/klettern.gif" width="840"></a>
+</p>
+
+<p align="center">
+  <b><a href="https://teyen616.github.io/">Selbst hochklettern: teyen616.github.io</a></b>
+</p>
+
+---
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
   <img alt="Tim Hötzel – Wirtschaftsinformatik, Berlin" src="assets/header-light.png">
