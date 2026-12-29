@@ -1,8 +1,8 @@
-<a href="https://teyen616.github.io/"><img alt="Tim Hötzel, Master Wirtschaftsinformatik an der HTW Berlin, Werkstudent Applikationsentwicklung bei Mercedes-Benz. Zur Webseite" src="assets/kopf.png" width="100%"></a>
+<a href="https://timhoetzel.github.io/"><img alt="Tim Hötzel, Master Wirtschaftsinformatik an der HTW Berlin, Werkstudent Applikationsentwicklung bei Mercedes-Benz. Zur Webseite" src="assets/kopf.png" width="100%"></a>
 
-Ich entwickle Webanwendungen und betreibe sie selbst, vom Code bis zum eigenen Server. [Webseite](https://teyen616.github.io/) | [LinkedIn](https://www.linkedin.com/in/tim-h%C3%B6tzel-a1b942299/)
+Ich entwickle Webanwendungen und betreibe sie selbst, vom Code bis zum eigenen Server. [Webseite](https://timhoetzel.github.io/) | [LinkedIn](https://www.linkedin.com/in/tim-h%C3%B6tzel-a1b942299/)
 
-### Ausgewähltes Projekt: [Sticker-App](https://github.com/TEYEN616/tyn-sticker-printing)
+### Ausgewähltes Projekt: [Sticker-App](https://github.com/timhoetzel/tyn-sticker-printing)
 
 Freunde laden Bilder hoch, ich gebe sie frei, mein Laserdrucker druckt sie auf Etikettenbögen. Die App läuft auf einem alten Mini-PC mit 4 GB RAM.
 
@@ -15,4 +15,4 @@ Freunde laden Bilder hoch, ich gebe sie frei, mein Laserdrucker druckt sie auf E
 ### Weitere Projekte
 
 - **Kubernetes mit GitOps:** Terraform installiert Argo CD im Cluster, Argo CD übernimmt jede Änderung aus dem Git.
-- **[Persönliche Webseite](https://github.com/TEYEN616/teyen616.github.io):** Kletterroute, 3D-Bausatz und Stickerbogen mit p5.js, Three.js und GSAP.
+- **[Persönliche Webseite](https://github.com/timhoetzel/timhoetzel.github.io):** Kletterroute, 3D-Bausatz und Stickerbogen mit p5.js, Three.js und GSAP.
